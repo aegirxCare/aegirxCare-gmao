@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: aegirxCare-gmao
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  api-docs:
+    path: /api/gmao/v3/api-docs
+  swagger-ui:
+    path: /api/gmao/swagger-ui.html
